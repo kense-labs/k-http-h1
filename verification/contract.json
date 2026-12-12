@@ -1,0 +1,8 @@
+{
+  "scope": "HTTP/1.1 消息起始行、单值头、Content-Length 正文和剩余流偏移。拒绝重复头与 Transfer-Encoding，不支持分块。",
+  "domain": "声明长度、实际字节数和读取预算各 0 至 5。",
+  "mutant": [
+    "    if size > limit || size > s.len - h - 4 { return false; }",
+    "    if size >= limit || size > s.len - h - 4 { return false; }"
+  ]
+}
